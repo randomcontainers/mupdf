@@ -11,10 +11,10 @@ upstream:
   tag-pattern: '^(\d+\.\d+\.\d+)$'
   version-template: '{1}'
   versioning: semver
-  version: 1.28.6
+  version: 1.28.7
   artifact:
     url: https://github.com/ArtifexSoftware/mupdf-downloads/releases/download/{version}/mupdf-{version}-source.tar.gz
-    sha256: dc85000640a45d90ca9b77b061f6ca67cce0c4d4fbecf8819647baf573eef101
+    sha256: 4052527c5064dc15033f8c2d842665afd409be520c9f52945ef703e5dec9d3ea
 image:
   entrypoint: [mutool]
   cmd: [-v]
